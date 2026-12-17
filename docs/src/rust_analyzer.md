@@ -150,6 +150,9 @@ analyzer server keeps a single analysis cache for discovery and flycheck,
 reuses the disk and remote caches your `.bazelrc` configures, and goes away
 with your `bazel clean --expunge`. Nothing is cached anywhere else.
 
+On a branch whose `rules_rust` predates the tools `setup` installed,
+discovery fails with a message asking for `setup` to be run again.
+
 ## Multiple configurations
 
 A crate built in several configurations is several rust-analyzer crates, one
